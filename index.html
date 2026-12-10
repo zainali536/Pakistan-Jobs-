@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Explore the latest government and private jobs in Pakistan. Search job openings by title, city, and category on Pakistan Jobs.">
+  <meta name="keywords" content="Pakistan jobs, government jobs, private jobs, jobs in Pakistan, latest jobs">
+  <meta name="author" content="Pakistan Jobs">
+  <meta name="robots" content="index, follow">
+  <title>Pakistan Jobs - Find the Latest Jobs in Pakistan</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="logo" href="#" aria-label="Pakistan Jobs home">Pakistan<span>Jobs</span></a>
+      <nav aria-label="Main navigation">
+        <a href="#latest">Latest Jobs</a>
+        <a href="#categories">Categories</a>
+        <a href="#about">About</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-content">
+        <p class="eyebrow">YOUR NEXT OPPORTUNITY STARTS HERE</p>
+        <h1>Find the right job in <span>Pakistan</span></h1>
+        <p class="hero-copy">Discover job opportunities from across Pakistan and take the next step in your career.</p>
+        <form class="search-form" id="searchForm" role="search">
+          <label class="sr-only" for="keyword">Job title or keyword</label>
+          <input id="keyword" type="search" placeholder="Job title or keyword">
+          <label class="sr-only" for="city">City</label>
+          <select id="city">
+            <option value="">All cities</option>
+            <option>Islamabad</option><option>Karachi</option><option>Lahore</option>
+            <option>Faisalabad</option><option>Rawalpindi</option><option>Peshawar</option>
+            <option>Quetta</option><option>Multan</option><option>Hyderabad</option>
+          </select>
+          <button type="submit">Search Jobs</button>
+        </form>
+        <p class="search-hint">Search by job title, organization, or city.</p>
+      </div>
+    </section>
+
+    <section class="section container" id="latest">
+      <div class="section-heading">
+        <div><p class="eyebrow">OPPORTUNITIES</p><h2>Latest Jobs</h2></div>
+        <span class="result-count" id="resultCount" aria-live="polite">Showing sample listings</span>
+      </div>
+      <div class="job-grid" id="jobList">
+        <article class="job-card" data-title="software developer" data-city="lahore" data-category="information technology">
+          <div class="job-top"><span class="tag">Private</span><span class="job-type">Full-time</span></div>
+          <h3>Software Developer</h3><p class="company">Example Technology Company</p>
+          <div class="job-meta"><span>📍 Lahore</span><span>💼 Information Technology</span></div>
+          <p class="job-description">Sample listing for a software development role. Replace this text with verified vacancy details.</p>
+          <a class="apply-link" href="mailto:careers@example.com?subject=Software%20Developer%20Enquiry">Enquire about this role <span>→</span></a>
+        </article>
+        <article class="job-card" data-title="administrative assistant" data-city="islamabad" data-category="administration">
+          <div class="job-top"><span class="tag government">Government</span><span class="job-type">Contract</span></div>
+          <h3>Administrative Assistant</h3><p class="company">Example Public Sector Organization</p>
+          <div class="job-meta"><span>📍 Islamabad</span><span>💼 Administration</span></div>
+          <p class="job-description">Sample listing. Check the official organization's notice for eligibility and deadlines.</p>
+          <a class="apply-link" href="mailto:careers@example.com?subject=Administrative%20Assistant%20Enquiry">Enquire about this role <span>→</span></a>
+        </article>
+        <article class="job-card" data-title="accounts officer" data-city="karachi" data-category="finance">
+          <div class="job-top"><span class="tag">Private</span><span class="job-type">Full-time</span></div>
+          <h3>Accounts Officer</h3><p class="company">Example Business Services</p>
+          <div class="job-meta"><span>📍 Karachi</span><span>💼 Finance</span></div>
+          <p class="job-description">Sample listing for an accounts role. Add salary, qualifications, and closing date before publishing.</p>
+          <a class="apply-link" href="mailto:careers@example.com?subject=Accounts%20Officer%20Enquiry">Enquire about this role <span>→</span></a>
+        </article>
+      </div>
+      <p class="empty-state" id="emptyState" hidden>No matching jobs found. Try another keyword or city.</p>
+      <p class="demo-note">Demo content: These are sample listings, not verified vacancies. Replace them with accurate, current job announcements before publishing.</p>
+    </section>
+
+    <section class="category-section" id="categories">
+      <div class="container">
+        <p class="eyebrow">EXPLORE OPPORTUNITIES</p><h2>Browse by Category</h2>
+        <div class="category-grid">
+          <a href="#latest" data-filter="government">Government Jobs <span>→</span></a>
+          <a href="#latest" data-filter="information technology">IT & Software <span>→</span></a>
+          <a href="#latest" data-filter="education">Education <span>→</span></a>
+          <a href="#latest" data-filter="finance">Banking & Finance <span>→</span></a>
+          <a href="#latest" data-filter="healthcare">Healthcare <span>→</span></a>
+          <a href="#latest" data-filter="administration">Administration <span>→</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container about-section" id="about">
+      <p class="eyebrow">ABOUT US</p><h2>Connecting people with opportunities</h2>
+      <p>Pakistan Jobs is a job information website concept designed to help visitors explore employment opportunities across Pakistan. Always confirm job details, eligibility, and application deadlines with the official employer.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a class="logo footer-logo" href="#">Pakistan<span>Jobs</span></a>
+      <p>© <span id="year"></span> Pakistan Jobs. All rights reserved.</p>
+      <p class="footer-note">Verify every vacancy through the employer's official website.</p>
+    </div>
+  </footer>
+  <script src="app.js"></script>
+</body>
+</html>
